@@ -1,0 +1,34 @@
+# ===== Go 编译产物 =====
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# ===== 运行时数据（不应提交） =====
+comic-reader.db
+comic-reader.db-shm
+comic-reader.db-wal
+config.json
+
+# ===== 前端构建产物 =====
+web/dist/
+web/node_modules/
+web/*.tsbuildinfo
+
+# ===== 开发临时文件 =====
+prompt.txt
+
+# ===== IDE / 编辑器 =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ===== 操作系统 =====
+.DS_Store
+Thumbs.db
+desktop.ini
